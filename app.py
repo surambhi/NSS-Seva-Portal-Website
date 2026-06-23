@@ -40,7 +40,7 @@ def get_db_connection():
     return mysql.connector.connect(
         host="localhost",
         user="root",
-        password="Surambhi@2005",  # change as needed
+        password="",  # change as needed
         database="nss_db"
     )
     cursor = db.cursor(dictionary=True)  # dictionary=True lets you use column names
