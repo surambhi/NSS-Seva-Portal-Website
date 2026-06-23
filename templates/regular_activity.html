@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Regular Activities | NSS Seva Portal</title>
+<!-- External CSS -->
+  <link rel="stylesheet" href="{{ url_for('static', filename='style/regular_activity.css') }}">
+  <!-- External JS -->
+  <script src="{{ url_for('static', filename='script/regular_activity.js') }}" defer></script>
+</head>
+
+<body>
+
+<header class="header-nss">
+<div class="header-wrap">
+  <div class="header-left">
+    <img src="{{ url_for('static', filename='images/logo.png') }}" alt="NSS Logo" class="logo">
+    <div class="title-wrap"><h1>NSS Seva Portal</h1><h2>National Service Scheme (NSS)</h2><div class="motto">“Not Me But You”</div></div>
+  </div>
+  <nav class="header-nav">
+    <a href="{{ url_for('home') }}" class="active">Home</a>
+    <a href="{{ url_for('activities') }}">Activities</a>
+    <a href="{{ url_for('awards') }}">Awards & Achievements</a>
+    <a href="{{ url_for('about') }}">About Us</a>
+    <a href="{{ url_for('contact') }}">Contact Us</a>
+  </nav>
+</div>
+</header>
+
+<main>
+<aside class="sidebar">
+<h3>NSS Sections</h3>
+<ul>
+<li><a href="{{ url_for('aim_objective') }}">Aim & Objective</a></li>
+<li><a href="{{ url_for('regular_activity') }}" class="active-side">Regular Activities</a></li>
+<li><a href="{{ url_for('special_camp') }}">Special Camp</a></li>
+</ul>
+</aside>
+
+<div>
+<h2 class="section-title">Regular Activities</h2>
+<div class="activity-box">
+  <div>
+    <label style="font-weight:600; margin-right:10px;">Select Year:</label>
+    <select id="yearFilter"><option value="">All Years</option></select>
+  </div>
+  <table>
+    <thead>
+      <tr>
+        <th>Activity Name</th>
+        <th>View Report</th>
+        <th>View Photos</th>
+      </tr>
+    </thead>
+    <tbody id="activityTableBody"></tbody>
+  </table>
+</div>
+</div>
+</main>
+
+<!-- LIGHTBOX -->
+<div id="lightboxModal">
+  <span id="lightboxClose">&times;</span>
+  <span class="lightbox-nav" id="prev">&#10094;</span>
+  <img id="lightboxImg" src="">
+  <span class="lightbox-nav" id="next">&#10095;</span>
+</div>
+
+<footer class="site-footer">
+  <div class="footer-wrapper">
+    <div class="footer-col">
+      <h3>About NSS</h3>
+      <p>
+        National Service Scheme, Dnyandeep College.<br>
+        “Not Me But You” — developing socially responsible citizens through service.
+      </p>
+    </div>
+
+    <div class="footer-col">
+      <h3>Contact</h3>
+      <p>📞 +91 8767091899</p>
+      <p>✉️ <a href="mailto:dnyandeepcollege@gmail.com">dnyandeepcollege@gmail.com</a></p>
+      <p>📍 Maharashtra, India</p>
+    </div>
+
+    <div class="footer-col">
+      <h3>NSS</h3>
+      <div class="footer-links">
+        <a href="{{ url_for('home') }}">Home</a> |
+        <a href="{{ url_for('activities') }}">Activities</a> |
+        <a href="{{ url_for('about') }}">About Us</a> |
+        <a href="{{ url_for('contact') }}">Contact Us</a>
+      </div>
+
+      <p class="copyright">
+        <span id="year"></span> NSS Unit, Dnyandeep College
+      </p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

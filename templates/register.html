@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Register</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='style/register.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="overlay">
+        <div>
+            <h2>Already Have Account?</h2>
+            <p>Login here</p>
+            <button onclick="goLogin()">Sign In</button>
+        </div>
+    </div>
+
+    <div class="form-container">
+        <form onsubmit="registerUser(event)">
+            <h2>Create Account</h2>
+
+            <input type="text" id="regUser" placeholder="Username" required>
+
+            <input 
+                type="email" 
+                id="regEmail" 
+                placeholder="Email" 
+                required
+                pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$"
+                title="Please enter a valid email address (example: user@gmail.com)"
+            >
+
+            <input type="password" id="regPass" placeholder="Password" required>
+            <input type="password" id="confirmPass" placeholder="Confirm Password" required>
+
+            <button type="submit">Register</button>
+        </form>
+    </div>
+
+</div>
+
+<script src="{{ url_for('static', filename='script/register.js') }}"></script>
+
+</body>
+</html>

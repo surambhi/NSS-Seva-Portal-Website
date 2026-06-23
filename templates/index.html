@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NSS Unit | Dnyandeep College</title>
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="{{ url_for('static', filename='style/index.css') }}">
+  <!-- External JS -->
+  <script src="{{ url_for('static', filename='script/index.js') }}" defer></script>
+</head>
+
+<body>
+
+<header>
+  <div class="header-wrap">
+
+    <div class="header-left">
+      <img src="{{ url_for('static', filename='images/logo.png') }}" alt="NSS Logo">
+
+      <div class="header-title">
+        <h1>NSS Seva Portal</h1>
+        <h2>National Service Scheme (NSS)</h2>
+        <div class="motto">“Not Me But You”</div>
+      </div>
+    </div>
+
+   <div class="header-right" id="authArea">
+
+{% if username %}
+
+  <span class="auth-user">👤 {{ username }}</span>
+  <a href="{{ url_for('user_logout') }}" class="auth-btn logout-btn">Logout</a>
+
+{% else %}
+
+  <a href="{{ url_for('login') }}" class="auth-btn login-btn">Login</a>
+  <a href="{{ url_for('admin_login') }}" class="auth-btn register-btn">Admin Login</a>
+
+{% endif %}
+
+</div>
+
+
+
+  </div>
+</header>
+
+<nav>
+  <ul id="menu">
+
+    <li class="dropdown">
+      <a href="{{ url_for('home') }}">Home ▾</a>
+      <ul class="dropdown-menu">
+        <li><a href="{{ url_for('aim_objective') }}">Aim & Objective</a></li>
+        <li><a href="{{ url_for('regular_activity') }}">Regular Activity</a></li>
+        <li><a href="{{ url_for('special_camp') }}">Special Camp</a></li>
+      </ul>
+    </li>
+
+    <li><a href="{{ url_for('activities') }}">Activities</a></li>
+    <li><a href="{{ url_for('awards') }}">Awards & Achievements</a></li>
+    <li><a href="{{ url_for('nss_enrollment') }}">NSS Unit</a></li>
+
+    
+    <li class="dropdown">
+      <a href="#">Downloads ▾</a>
+      <ul class="dropdown-menu">
+        <li><a href="{{ url_for('static', filename='pdf/work dairy.pdf') }}" target="_blank">Work diary</a></li>
+        <li><a href="{{ url_for('static', filename='pdf/Undertaken Form.pdf') }}" target="_blank">Undertaken Form</a></li>
+      </ul>
+    </li>
+
+    <li><a href="https://mybharat.gov.in/" target="_blank">My Bharat Portal</a></li>
+    <li><a href="{{ url_for('about') }}">About Us</a></li>
+    <li><a href="{{ url_for('contact') }}">Contact Us</a></li>
+
+  </ul>
+</nav>
+
+<section class="hero">
+  <div class="slider">
+    <div class="slide active">
+      <img src="{{ url_for('static', filename='images/1.jpeg') }}">
+    </div>
+    <div class="slide">
+      <img src="{{ url_for('static', filename='images/2.jpg') }}">
+    </div>
+    <div class="slide">
+      <img src="{{ url_for('static', filename='images/3.jpeg') }}">
+    </div>
+  </div>
+
+  <div class="hero-text">
+    <h2>Service • Discipline • Leadership</h2>
+    <p>Empowering students through community service</p>
+  </div>
+</section>
+
+<!-- MAIN CONTENT -->
+<main>
+
+  <div class="stats">
+    <div class="stat"><h3>1600+</h3><p>Volunteers</p></div>
+    <div class="stat"><h3>500+</h3><p>Programs</p></div>
+    <div class="stat"><h3>20+</h3><p>Special Camps</p></div>
+  </div>
+
+  <div class="section">
+    <h2>About NSS</h2>
+    <p>
+      The National Service Scheme (NSS) is a flagship programme of the Government of India
+      aimed at developing the personality and character of students through voluntary
+      community service. The NSS Unit of Dnyandeep College actively contributes to nation
+      building by engaging students in social, environmental, and educational activities.
+    </p>
+  </div>
+
+  <div class="section">
+    <h2>Vision</h2>
+    <p>
+      To develop socially responsible, disciplined, and committed youth with leadership
+      qualities who contribute positively towards community development and nation building.
+    </p>
+  </div>
+
+  <div class="section">
+    <h2>Mission</h2>
+    <ul>
+      <li>To inculcate the spirit of social service and civic responsibility</li>
+      <li>To provide opportunities for community engagement</li>
+      <li>To promote national integration and environmental awareness</li>
+      <li>To develop leadership, teamwork, and democratic values</li>
+    </ul>
+  </div>
+
+ 
+ 
+
+ <div class="section">
+  <h2>Recent Activities</h2>
+
+  <div class="activities">
+
+    <div class="activity-card">
+      <img src="{{ url_for('static', filename='images/har ghar tiranga.jpg') }}" alt="Har Ghar Tiranga">
+      <h3>Har Ghar Tiranga</h3>
+      <p>
+        “Har Ghar Tiranga inspires every citizen to proudly hoist the Tricolour and celebrate the spirit of unity, patriotism, and nation-building.”
+      </p>
+    </div>
+
+    <div class="activity-card">
+      <img src="{{ url_for('static', filename='images/Blood Donation.jpg') }}" alt="Blood Donation Camp">
+      <h3>Blood Donation Camp</h3>
+      <p>
+“Volunteers donated blood to save lives and support patients in need.”      </p>
+    </div>
+
+    <div class="activity-card">
+      <img src="{{ url_for('static', filename='images/clean.jpeg') }}" alt="Village Cleanliness Drive">
+      <h3>Village Cleanliness Drive</h3>
+      <p>
+        Awareness programs on hygiene and sanitation in nearby villages.
+      </p>
+    </div>
+
+  </div>
+</div>
+
+  
+</main>
+
+<footer class="site-footer">
+  <div class="footer-wrapper">
+    <div class="footer-col">
+      <h3>About NSS</h3>
+      <p>
+        National Service Scheme, Dnyandeep College.<br>
+        “Not Me But You” — developing socially responsible citizens through service.
+      </p>
+    </div>
+
+    <div class="footer-col">
+      <h3>Contact</h3>
+      <p>📞 +91 8767091899</p>
+      <p>✉️ <a href="mailto:dnyandeepcollege@gmail.com">dnyandeepcollege@gmail.com</a></p>
+      <p>📍 Maharashtra, India</p>
+    </div>
+
+    <div class="footer-col">
+      <h3>NSS</h3>
+      <div class="footer-links">
+        <a href="{{ url_for('home') }}">Home</a> |
+        <a href="{{ url_for('activities') }}">Activities</a> |
+        <a href="{{ url_for('about') }}">About Us</a> |
+        <a href="{{ url_for('contact') }}">Contact Us</a>
+      </div>
+
+      <p class="copyright">
+        <span id="year"></span> NSS Unit, Dnyandeep College
+      </p>
+    </div>
+  </div>
+</footer>
+{% with messages = get_flashed_messages() %}
+  {% if messages %}
+    <script>
+      alert("{{ messages[0] }}");
+    </script>
+  {% endif %}
+{% endwith %}
+
+
+</body>
+</html>

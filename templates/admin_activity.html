@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin - Regular Activities</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='style/admin_activity.css') }}">
+</head>
+<body>
+
+<h1>Manage Regular Activities</h1>
+
+<div class="form-box">
+    <!-- Activity Form -->
+    <label>Activity Name</label>
+    <input type="text" id="activityName" placeholder="Enter Activity Name">
+
+    <!-- Academic Year -->
+    <label>Select Academic Year</label>
+    <select name="year" id="yearSelect" required onchange="checkOtherYear(this.value)">
+        <option value="">-- Select Year --</option>
+    </select>
+
+    <input type="text"
+           id="otherYear"
+           name="otherYear"
+           placeholder="Enter New Academic Year"
+           style="display:none; margin-top:8px;">
+
+    <label>Upload Report</label>
+    <input type="file" id="activityReport">
+
+    <label>Upload Images</label>
+    <input type="file" id="activityImages" multiple>
+
+    <button id="addBtn" onclick="addActivity()">Add Activity</button>
+
+    <!-- Filter -->
+    <div style="margin-top:20px;">
+        <label>Filter by Year:</label>
+        <select id="filterYear" onchange="filterActivities()">
+            <option value="">All Years</option>
+        </select>
+    </div>
+
+    <!-- Activity Table -->
+    <h2>📋 Added Activities</h2>
+    <table border="1" width="100%" id="activityTable">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Year</th>
+                <th>Report</th>
+                <th>Gallery</th>
+                <th>Edit</th>
+                <th>Delete</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+</div>
+
+<!-- JS -->
+<script src="{{ url_for('static', filename='script/admin_activity.js') }}"></script>
+
+</body>
+</html>

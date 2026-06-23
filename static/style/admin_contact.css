@@ -1,0 +1,65 @@
+body{
+  font-family:Segoe UI, sans-serif;
+  background:#eef3f9;
+  padding:40px;
+}
+
+h1{
+  color:#003f7d;
+  margin-bottom:20px;
+}
+
+table{
+  width:100%;
+  background:white;
+  border-collapse:collapse;
+  border-radius:12px;
+  overflow:hidden;
+  box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+th,td{
+  padding:12px;
+  border:1px solid #ddd;
+  text-align:center;
+}
+
+th{
+  background:#003f7d;
+  color:white;
+}
+
+button{
+  padding:6px 10px;
+  border:none;
+  border-radius:6px;
+  cursor:pointer;
+  font-size:13px;
+  color:white;
+  margin:2px;
+}
+
+.edit-btn{
+  background:#0a6ebd;
+}
+
+.edit-btn:hover{
+  background:#ff9f1c;
+  color:black;
+}
+
+.delete-btn{
+  background:#c0392b;
+}
+
+.delete-btn:hover{
+  background:#e74c3c;
+}
+button.save-btn {
+    background-color: #fd710d !important;
+    color: #ffffff !important;
+    border: none !important;
+    padding: 6px 14px !important;
+    border-radius: 6px !important;
+    cursor: pointer !important;
+}

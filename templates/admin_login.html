@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Login</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='style/admin_login.css') }}">
+
+</head>
+<body>
+
+<div class="admin-card">
+
+  <div class="admin-icon">🔐</div>
+
+  <h2>Admin Login</h2>
+  <p>Restricted access for administrators</p>
+
+  <form id="adminForm">
+
+    <div class="input-group">
+      <input type="text" id="adminUser" placeholder="Username" required>
+    </div>
+
+    <div class="input-group">
+      <input type="password" id="adminPass" placeholder="Password" required>
+    </div>
+
+    <button type="submit">Login</button>
+  </form>
+
+  <div class="note">
+    Only authorized personnel allowed
+  </div>
+
+</div>
+
+<script src="{{ url_for('static', filename='script/admin_login.js') }}"></script>
+
+</body>
+</html>

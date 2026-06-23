@@ -1,0 +1,51 @@
+body{
+    font-family:Segoe UI;
+    background:#f4f6fa;
+    padding:40px;
+}
+
+h2{
+    margin-bottom:20px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:white;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+th,td{
+    border:1px solid #ddd;
+    padding:12px;
+    text-align:center;
+}
+
+th{
+    background:#003f7d;
+    color:white;
+}
+
+button{
+    padding:6px 12px;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+.edit-btn{
+    background:#28a745;
+    color:white;
+}
+
+.delete-btn{
+    background:#dc3545;
+    color:white;
+}
+
+.back-btn{
+    margin-top:20px;
+    padding:10px 20px;
+    background:#5b3cc4;
+    color:white;
+}

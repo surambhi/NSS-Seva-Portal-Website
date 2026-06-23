@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{{ title }} - Gallery</title>
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style/regular_activity.css') }}">
+</head>
+<body>
+
+<h2 style="text-align:center; margin:30px 0;">
+    {{ title }} - Photo Gallery
+</h2>
+
+<div style="display:flex; flex-wrap:wrap; gap:20px; justify-content:center;">
+    {% for img in images %}
+        <img src="{{ url_for('static', filename=img) }}"
+             style="width:300px; border-radius:10px;
+                    box-shadow:0 4px 10px rgba(0,0,0,0.1);">
+    {% endfor %}
+</div>
+
+</body>
+</html>

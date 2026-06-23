@@ -1,0 +1,326 @@
+:root {
+  --primary: #003f7d;
+  --secondary: #0a6ebd;
+  --accent: #ff9f1c;
+  --light: #f8f9fa;
+  --dark: #212529;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: var(--light);
+  color: var(--dark);
+  line-height: 1.7;
+}
+
+/* Header, Sidebar, Hero, Section, Stats, CTA, Footer */
+/* Copy the CSS from your HTML <style> block */
+/* ================= HEADER ================= */
+.header-nss {
+  background: linear-gradient(90deg, var(--primary), var(--secondary));
+  padding: 20px 40px;
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.header-wrap {
+  max-width: 1400px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.header-left .logo {
+  width: 80px;
+  border-radius: 50%;
+  background: white;
+  padding: 5px;
+}
+
+.title-wrap h1 {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.title-wrap h2 {
+  font-size: 18px;
+  font-weight: bold;
+  color: var(--accent);
+}
+
+.motto {
+  font-size: 14px;
+}
+
+.header-nav {
+  display: flex;
+  gap: 25px;
+}
+
+.header-nav a {
+  text-decoration: none;
+  color: white;
+  font-weight: 600;
+  padding-bottom: 4px;
+  position: relative;
+}
+
+.header-nav a.active::after,
+.header-nav a:hover::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: var(--accent);
+  border-radius: 2px;
+}
+
+/* ================= MAIN LAYOUT ================= */
+main {
+  max-width: 1400px;
+  margin: 60px 0;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 40px;
+}
+
+/* ================= SIDEBAR ================= */
+.sidebar {
+background: #eaf4ff;
+  padding: 25px;
+  border-radius: 18px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+  height: fit-content;
+  position: sticky;
+  top: 120px;
+}
+
+
+
+.sidebar h3 {
+  color: var(--primary);
+  margin-bottom: 15px;
+  border-left: 5px solid var(--accent);
+  padding-left: 8px;
+}
+
+.sidebar ul {
+  list-style: none;
+}
+
+.sidebar ul li {
+  margin-bottom: 12px;
+}
+
+.sidebar ul li a {
+  text-decoration: none;
+  color: var(--dark);
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.sidebar ul li a:hover {
+  color: var(--secondary);
+  padding-left: 6px;
+}
+
+/* ================= HERO ================= */
+.hero {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 40px;
+  align-items: center;
+  margin-bottom: 60px;
+}
+
+.hero-text h2 {
+  font-size: 40px;
+}
+
+.hero-text span {
+  color: var(--secondary);
+}
+
+.hero-text p {
+  margin: 20px 0;
+  font-size: 18px;
+}
+
+.hero-box {
+  position: relative;
+  height: 300px;
+  border-radius: 24px;
+  overflow: hidden;
+}
+
+.hero-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: absolute;
+  opacity: 0;
+  transition: opacity 1s ease-in-out;
+}
+
+.hero-box img.active {
+  opacity: 1;
+}
+
+/* ================= SECTION ================= */
+.section {
+  margin-bottom: 60px;
+}
+
+.section h2 {
+  color: var(--primary);
+  margin-bottom: 20px;
+  border-left: 6px solid var(--accent);
+  padding-left: 10px;
+}
+
+.about-box {
+  background: white;
+  padding: 30px;
+  border-radius: 18px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+}
+
+.activities {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+}
+
+.activity-card {
+  background: white;
+  padding: 20px;
+  border-radius: 18px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+}
+
+.activity-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 10px;
+}
+
+/* ================= STATS ================= */
+.stats {
+  background: linear-gradient(90deg, var(--primary), var(--secondary));
+  padding: 60px 20px;
+  color: white;
+  border-radius: 20px;
+  margin-bottom: 60px;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 30px;
+  text-align: center;
+}
+
+/* ================= CTA ================= */
+.cta {
+  background: white;
+  padding: 50px;
+  text-align: center;
+  border-radius: 24px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+/* ================= FOOTER ================= */
+.site-footer {
+  background: #002f5f;
+  color: #e6f0ff;
+  margin-top: 40px;
+  padding: 35px 20px;
+}
+
+.footer-wrapper {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+  text-align: center;
+}
+
+/* column text alignment on desktop */
+@media (min-width: 768px) {
+  .footer-wrapper {
+    text-align: left;
+  }
+}
+
+.footer-col h3 {
+  color: var(--accent);
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.footer-col p {
+  font-size: 15px;
+  line-height: 1.5;
+  margin-bottom: 6px;
+}
+
+.footer-col a {
+  color: #ffcc80;
+  text-decoration: none;
+  font-size: 15px;
+}
+
+.footer-col a:hover {
+  text-decoration: underline;
+}
+
+.footer-links {
+  font-size: 13px;
+}
+
+.footer-links a {
+  margin: 0 4px;
+}
+
+.copyright {
+  margin-top: 14px;
+  font-size: 12px;
+  color: #cddcff;
+}
+
+/* ================= RESPONSIVE ================= */
+@media(max-width:768px){
+  main {
+    grid-template-columns: 1fr;
+  }
+  .sidebar {
+    position: relative;
+    top: 0;
+  }
+  .hero {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+}

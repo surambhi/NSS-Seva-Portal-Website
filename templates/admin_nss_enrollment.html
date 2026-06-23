@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>NSS Admin - Enrollment & Registration</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style/admin_nss_enrollment.css') }}">
+</head>
+<body>
+
+<h1>Enrollment and Registration</h1>
+
+<div class="form-box">
+<form id="enrollmentForm"
+      method="POST"
+      action="{{ url_for('admin_nss_enrollment') }}"
+      enctype="multipart/form-data">        <!-- Academic Year -->
+        <label>Select Academic Year</label>
+        <select name="year" id="yearSelect" onchange="toggleOther(this)" required>
+            <option value="">-- Select Year --</option>
+            
+            <option value="Other">Other (Type New Year)</option>
+        </select>
+        <input type="text"
+               id="otherYear"
+               name="otherYear"
+               placeholder="Enter New Academic Year"
+               style="display:none; margin-top:8px;">
+
+        <!-- Files -->
+        <label>Enrollment of Students (PDF/DOC)</label>
+        <input type="file" name="enrollment" accept=".pdf,.doc,.docx" required>
+
+        <label>Registration (PDF/DOC)</label>
+        <input type="file" name="registration" accept=".pdf,.doc,.docx" required>
+
+        <button type="submit" id="submitBtn" class="add-btn">Add Record</button>
+
+    </form>
+</div>
+
+<!-- Filter -->
+<div style="margin:15px 0;">
+    <label>Filter by Academic Year:</label>
+    <select id="filterYear">
+        <option value="">All Years</option>
+    </select>
+</div>
+
+<!-- Table -->
+<table>
+    <thead>
+        <tr>
+            <th>No</th>
+            <th>Year</th>
+            <th>Enrollment</th>
+            <th>Registration</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+    <tbody id="enrollmentTableBody"></tbody>
+</table>
+
+
+<script src="{{ url_for('static', filename='script/admin_nss_enrollment.js') }}"></script>
+
+</body>
+</html>

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NSS Seva Portal | Dnyandeep College</title>
+
+<!-- External CSS -->
+<link rel="stylesheet" href="{{ url_for('static', filename='style/home.css') }}">
+<!-- External JS -->
+<script src="{{ url_for('static', filename='script/home.js') }}" defer></script>
+</head>
+
+<body>
+
+<header class="header-nss">
+  <div class="header-wrap">
+    <div class="header-left">
+      <img src="{{ url_for('static', filename='images/logo.png') }}" alt="NSS Logo" class="logo">
+      <div class="title-wrap">
+        <h1>NSS Seva Portal</h1>
+        <h2>National Service Scheme (NSS)</h2>
+        <div class="motto">“Not Me But You”</div>
+      </div>
+    </div>
+    <nav class="header-nav">
+      <a href="{{ url_for('home') }}" class="active">Home</a>
+      <a href="{{ url_for('activities') }}">Activities</a>
+      <a href="{{ url_for('awards') }}">Awards & Achievements</a>
+      <a href="{{ url_for('about') }}">About Us</a>
+      <a href="{{ url_for('contact') }}">Contact Us</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<!-- SIDEBAR -->
+<aside class="sidebar">
+  <h3>NSS Sections</h3>
+  <ul>
+    <li><a href="{{ url_for('aim_objective') }}">Aim & Objectives</a></li>
+    <li><a href="{{ url_for('regular_activity') }}">Regular Activities</a></li>
+    <li><a href="{{ url_for('special_camp') }}">Special Camp</a></li>
+  </ul>
+</aside>
+
+<div class="main-content">
+
+<section class="hero">
+  <div class="hero-text">
+    <h2>Not Me, <span>But You</span></h2>
+    <p>NSS Seva Portal connects volunteers and institutions to build a responsible nation.</p>
+  </div>
+  <div class="hero-box">
+    <img src="{{ url_for('static', filename='images/1.jpeg') }}" class="active">
+    <img src="{{ url_for('static', filename='images/2.jpg') }}">
+    <img src="{{ url_for('static', filename='images/3.jpeg') }}">
+  </div>
+</section>
+
+<section class="section" id="regular">
+  <div class="activities">
+    <div class="activity-card">
+      <img src="{{ url_for('static', filename='images/home1.jpg') }}">
+      <h3>Health & Wellness</h3>
+      <p>Blood donation and awareness programs.</p>
+    </div>
+    <div class="activity-card">
+      <img src="{{ url_for('static', filename='images/home2.jpeg') }}">
+      <h3>Environment</h3>
+      <p>Tree plantation and cleanliness drives.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="camp">
+  <h2>Special Camp</h2>
+  <div class="about-box">
+    <p>
+      NSS Special Camp is a 7-day residential rural camp where volunteers
+      conduct awareness drives, cleanliness campaigns, health checkups,
+      and community development programs.
+    </p>
+  </div>
+</section>
+
+<section class="stats">
+  <div class="stats-grid">
+    <div><h3>5000+</h3><p>Volunteers</p></div>
+    <div><h3>300+</h3><p>Activities</p></div>
+    <div><h3>50+</h3><p>Institutions</p></div>
+  </div>
+</section>
+
+<section class="cta">
+  <h2>Join Hands for a Better Tomorrow</h2>
+  <p>Be a responsible citizen. Be an NSS Volunteer.</p>
+</section>
+
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-wrapper">
+    <div class="footer-col">
+      <h3>About NSS</h3>
+      <p>
+        National Service Scheme, Dnyandeep College.<br>
+        “Not Me But You” — developing socially responsible citizens through service.
+      </p>
+    </div>
+    <div class="footer-col">
+      <h3>Contact</h3>
+      <p>📞 +91 8767091899</p>
+      <p>✉️ <a href="mailto:dnyandeepcollege@gmail.com">dnyandeepcollege@gmail.com</a></p>
+      <p>📍 Maharashtra, India</p>
+    </div>
+    <div class="footer-col">
+      <h3>NSS</h3>
+      <div class="footer-links">
+        <a href="{{ url_for('home') }}">Home</a> |
+        <a href="{{ url_for('activities') }}">Activities</a> |
+        <a href="{{ url_for('about') }}">About Us</a> |
+        <a href="{{ url_for('contact') }}">Contact Us</a>
+      </div>
+      <p class="copyright">
+        <span id="year"></span> NSS Unit, Dnyandeep College
+      </p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

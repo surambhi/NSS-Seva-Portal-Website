@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aim & Objectives | NSS Seva Portal</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='style/aim_objective.css') }}">
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+<header class="header-nss">
+  <div class="header-wrap">
+
+    <div class="header-left">
+      <img src="{{ url_for('static', filename='images/logo.png') }}" 
+           alt="NSS Logo" class="logo">
+
+      <div class="title-wrap">
+        <h1>NSS Seva Portal</h1>
+        <h2>National Service Scheme (NSS)</h2>
+        <div class="motto">“Not Me But You”</div>
+      </div>
+    </div>
+
+    <nav class="header-nav">
+      <a href="{{ url_for('home') }}" class="active">Home</a>
+      <a href="{{ url_for('activities') }}">Activities</a>
+      <a href="{{ url_for('awards') }}">Awards & Achievements</a>
+      <a href="{{ url_for('about') }}">About Us</a>
+      <a href="{{ url_for('contact') }}">Contact Us</a>
+    </nav>
+
+  </div>
+</header>
+
+<!-- ================= MAIN ================= -->
+
+<main>
+
+  <aside class="sidebar">
+  <h3>NSS Sections</h3>
+  <ul>
+<li>
+  <a href="{{ url_for('aim_objective') }}" class="active-side">
+    Aim & Objectives
+  </a>
+</li>
+    <li><a href="{{ url_for('regular_activity') }}">Regular Activities</a></li>
+    <li><a href="{{ url_for('special_camp') }}">Special Camp</a></li>
+  </ul>
+</aside>
+
+  <div>
+
+    <div class="page-title"><strong>Aim & Objectives</strong></div>
+
+    <div class="page-desc">
+      The National Service Scheme (NSS) aims at personality development
+      through community service and nation-building activities.
+    </div>
+
+    <div class="section-box">
+      <h3>Main Aim of NSS</h3>
+      <p>
+        The primary aim of NSS is the development of student personality
+        through community service.
+      </p>
+    </div>
+
+    <div class="section-box">
+      <h3>Objectives of NSS</h3>
+      <ul>
+        <li>Understand the community in which they work.</li>
+        <li>Identify community needs and problems.</li>
+        <li>Develop social and civic responsibility.</li>
+        <li>Promote national integration and harmony.</li>
+        <li>Encourage environmental awareness.</li>
+        <li>Develop leadership and teamwork skills.</li>
+      </ul>
+    </div>
+
+  </div>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="site-footer">
+  <div class="footer-wrapper">
+    <div class="footer-col">
+      <h3>About NSS</h3>
+      <p>
+        National Service Scheme, Dnyandeep College.<br>
+        “Not Me But You” — developing socially responsible citizens through service.
+      </p>
+    </div>
+    <div class="footer-col">
+      <h3>Contact</h3>
+      <p>📞 +91 8767091899</p>
+      <p>✉️ <a href="mailto:dnyandeepcollege@gmail.com">dnyandeepcollege@gmail.com</a></p>
+      <p>📍 Maharashtra, India</p>
+    </div>
+    <div class="footer-col">
+      <h3>NSS</h3>
+      <div class="footer-links">
+        <a href="{{ url_for('home') }}">Home</a> |
+        <a href="{{ url_for('activities') }}">Activities</a> |
+        <a href="{{ url_for('about') }}">About Us</a> |
+        <a href="{{ url_for('contact') }}">Contact Us</a>
+      </div>
+      <p class="copyright">
+        <span id="year"></span> NSS Unit, Dnyandeep College
+      </p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

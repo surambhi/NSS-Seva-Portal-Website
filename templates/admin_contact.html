@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Admin - Contact Messages</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='style/admin_contact.css') }}">
+
+</head>
+
+<body>
+
+<h1>Contact Messages</h1>
+
+<table>
+<thead>
+<tr>
+<th>No</th>
+<th>Name</th>
+<th>Email</th>
+<th>Message</th>
+<th>Date</th>
+<th>Action</th>
+</tr>
+</thead>
+
+<tbody id="feedbackTable"></tbody>
+
+</table>
+
+<script src="{{ url_for('static', filename='script/admin_contact.js') }}"></script>
+
+</body>
+</html>

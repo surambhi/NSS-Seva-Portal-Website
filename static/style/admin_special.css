@@ -1,0 +1,171 @@
+/* ================= GLOBAL STYLES ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    background: #eef3f9;
+    padding: 40px;
+}
+
+/* ================= HEADINGS ================= */
+h1 {
+    color: #003f7d;
+    margin-bottom: 20px;
+}
+
+/* ================= FORM BOX ================= */
+.form-box {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    margin-bottom: 30px;
+}
+
+.form-box input,
+.form-box select {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.add-btn {
+    padding: 10px 15px;
+    background: #003f7d;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.add-btn:hover {
+    background: #0a6ebd;
+}
+
+/* ================= TABLE ================= */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    margin-top: 20px;
+}
+
+th, td {
+    padding: 10px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+th {
+    background: #003f7d;
+    color: white;
+}
+button{
+    padding:10px 15px;
+    background:#003f7d;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+/* ================= EDIT / DELETE BUTTONS ================= */
+table button.edit-btn {
+    background-color: #28a745 !important; /* Green */
+    color: white !important;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+table button.edit-btn:hover {
+    background-color: #218838 !important; /* Darker Green */
+}
+
+table button.delete-btn {
+    background-color: #dc3545 !important; /* Red */
+    color: white !important;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+table button.delete-btn:hover {
+    background-color: #c82333 !important; /* Darker Red */
+}
+
+/* ================= MODAL ================= */
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modal-content {
+    background: white;
+    padding: 20px;
+    border-radius: 5px;
+    width: 400px;
+    position: relative;
+}
+
+.modal-content h3 {
+    margin-bottom: 15px;
+    color: #003f7d;
+}
+
+.close {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    cursor: pointer;
+    font-size: 22px;
+    font-weight: bold;
+    color: #333;
+}
+
+.close:hover {
+    color: #000;
+}
+
+/* ================= LINKS ================= */
+a.view-btn {
+    background: #007bff;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 4px;
+    text-decoration: none;
+    transition: background 0.3s;
+}
+
+a.view-btn:hover {
+    background: #0056b3;
+}
+
+/* ================= IMAGE THUMBNAILS ================= */
+img.thumb {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    margin-right: 3px;
+    border-radius: 4px;
+}

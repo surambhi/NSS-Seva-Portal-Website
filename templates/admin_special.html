@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>NSS Admin - Manage Special Camps</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style/admin_special.css') }}">
+</head>
+<body>
+
+<h1>Manage Special Camps</h1>
+
+<div class="form-box">
+
+<form id="campForm" enctype="multipart/form-data">
+
+    <!-- Academic Year -->
+    <label>Select Academic Year</label>
+
+<select name="year" id="yearSelect" required>
+    <option value="">-- Select Year --</option>
+</select>
+
+<input type="text"
+       id="otherYear"
+       name="otherYear"
+       placeholder="Enter New Academic Year"
+       style="display:none; margin-top:8px;">
+
+
+
+
+
+    <!-- Files -->
+    <label>Details of Camp (PDF/DOC)</label>
+    <input type="file" name="campDetails" accept=".pdf,.doc,.docx">
+
+    <label>Consolidated Form (PDF/DOC)</label>
+    <input type="file" name="campForm" accept=".pdf,.doc,.docx">
+
+    <label>Student Attendance (PDF/DOC)</label>
+    <input type="file" name="campAttendance" accept=".pdf,.doc,.docx">
+
+    <label>Presentation (PPT/PPTX)</label>
+    <input type="file" name="ppt" accept=".ppt,.pptx">
+
+    <button type="submit" id="submitBtn" class="add-btn">Add Camp</button>
+
+</form>
+
+</div>
+
+
+<!-- Table -->
+<table>
+
+<thead>
+<tr>
+    <th>No</th>
+    <th>Year</th>
+    <th>Camp Details</th>
+    <th>Form</th>
+    <th>Attendance</th>
+    <th>PPT</th>
+    <th>Action</th>
+</tr>
+</thead>
+
+<tbody id="campTableBody"></tbody>
+<!-- Filter -->
+<div style="margin:15px 0;">
+    <label>Filter by Academic Year:</label>
+    <select id="filterYear">
+        <option value="">All Years</option>
+    </select>
+</div>
+
+</table>
+
+
+<script src="{{ url_for('static', filename='script/admin_special.js') }}"></script>
+
+
+
+
+</body>
+</html>
